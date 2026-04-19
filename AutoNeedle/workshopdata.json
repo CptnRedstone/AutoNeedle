@@ -1,0 +1,18 @@
+{
+  "Title": "Auto Needle",
+  "Description": "Automatically grows Spearmaster needles for you, toggled by pressing the Special key. Follows all normal growth behaviors as if you were holding Grab, just without emulating Grab:\r\n- Like holding Grab, you will passively grow needles when not touching any inputs, needles will pause when moving/with full hands, and needles will regress when unconscious.\r\n- Unlike holding Grab, this will never trigger other Grab-related actions like picking up/dropping items, swapping hands, piggybacking a pup, etc.\r\n\r\nThis is designed to be a QOL/accessibility feature, NOT a cheat. Don\u0027t bother asking for something like spear growth while moving, it won\u0027t happen.\r\nJolly and Meadow compatible. If you want to ban this in your Rain Meadow lobbies (like for super competitive arena), the mod ID is \u0022CaptainRedstone.AutoNeedle\u0022.\r\n",
+  "ID": "CaptainRedstone.AutoNeedle",
+  "Version": "1.0.0",
+  "TargetGameVersion": "v1.11.8",
+  "Requirements": "moreslugcats",
+  "RequirementNames": "More Slugcats Expansion",
+  "Authors": "Captain Redstone",
+  "Visibility": "Public",
+  "Tags": [
+    "Game Mechanics",
+    "Accessibility"
+  ],
+  "WorkshopID": 3709778602,
+  "UploadFilesOnly": false,
+  "UploadThumbnail": false
+}

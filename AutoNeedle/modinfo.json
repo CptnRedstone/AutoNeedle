@@ -1,0 +1,11 @@
+{
+    "id": "CaptainRedstone.AutoNeedle",
+    "name": "Auto Needle",
+    "version": "1.0.0",
+    "authors": "Captain Redstone",
+    "description": "Automatically grows Spearmaster needles for you, toggled by pressing the Special key. Follows all normal growth behaviors as if you were holding Grab, just without emulating Grab.",
+    "requirements": ["moreslugcats"],
+    "requirements_names": ["More Slugcats Expansion"],
+    "tags": [ "Game Mechanics", "Accessibility" ],
+    "checksum_override_version": true
+}
